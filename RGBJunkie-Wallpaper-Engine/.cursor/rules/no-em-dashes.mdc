@@ -1,0 +1,21 @@
+---
+description: Never use em dashes in writing
+alwaysApply: true
+---
+
+# No em dashes
+
+Do not use em dashes (—) or en dashes (–) in prose, UI copy, comments, commits, changelogs, docs, or chat replies.
+
+Use one of these instead:
+- A period and a new sentence
+- A comma
+- A colon
+- Parentheses
+- A regular hyphen (-) only for compounds (e.g. tip-jar) or ranges where needed (e.g. v0.2.46)
+
+Examples:
+- Bad: `HUD is free — tip if you like.`
+- Good: `HUD is free. Tip if you like.`
+- Bad: `**Repair sensors** — it finishes faster.`
+- Good: `**Repair sensors**: it finishes faster.`

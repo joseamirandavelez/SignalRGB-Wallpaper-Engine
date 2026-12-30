@@ -1,0 +1,40 @@
+---
+description: Never put website or marketing-site changes in a desktop app changelog
+alwaysApply: true
+---
+
+# App changelogs are for the app
+
+Do not add rgbjunkie.com, download-page, Help Center site, or other marketing-site work to a desktop app `docs/CHANGELOG.md` (Lights, Lights3D, HUD, Hub, Macros, Deck, Wallpaper).
+
+Those notes are for people using the installed app: lights, tray, Settings, installer, in-app update check. Write for them, not for you or other developers. Do not tell them to rebuild, recompile, restart from source, or run a build ("Rebuild Lights3D" is not OK). A new page, layout, or fix on the website is not an app release note.
+
+## Put website work here instead
+
+- The site files under `C:\wamp64\www\` (or that product's site folder)
+- Not in the app's What's new
+
+## Allowed in the app changelog
+
+- In-app Help, Settings, or a menu that opens a URL, when the **app** changed
+- In-app update check / install from rgbjunkie.com, when the **app** changed
+
+## Not allowed
+
+- "The download page is easier to scan"
+- "Macros now has a changelog page on the website"
+- "Help Center on the website loads again"
+- Download-page 500s, hero layout, site config
+- "Rebuild Lights3D", "Rebuild HUD", or any compile / run-from-source instruction
+
+```text
+Bad:  #### Download page
+      - **What's new on the website**: Macros has a changelog page on rgbjunkie.com.
+
+Good: leave the app changelog alone. Edit the site. Next app notes stay about Macros itself.
+
+Bad:  The rest of the desk should keep running. Rebuild Lights3D.
+Good: The rest of the desk should keep running.
+```
+
+Do not rewrite old shipped app changelog sections as a drive-by. Remove website bullets from the current **development** section when you find them.
